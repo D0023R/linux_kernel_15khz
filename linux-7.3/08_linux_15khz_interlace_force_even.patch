@@ -17,7 +17,7 @@ Index: linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dcn10/dcn10_hwseq.c
 ===================================================================
 --- linux-7.3.orig/drivers/gpu/drm/amd/display/dc/hwss/dcn10/dcn10_hwseq.c
 +++ linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dcn10/dcn10_hwseq.c
-@@ -3981,6 +3981,10 @@ static void apply_front_porch_workaround
+@@ -3980,6 +3980,10 @@ static void apply_front_porch_workaround
  	if (timing->flags.INTERLACE == 1) {
  		if (timing->v_front_porch < 2)
  			timing->v_front_porch = 2;

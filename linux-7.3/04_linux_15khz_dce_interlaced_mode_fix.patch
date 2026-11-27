@@ -157,7 +157,7 @@ Index: linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dce110/dce110_hwseq.c
 ===================================================================
 --- linux-7.3.orig/drivers/gpu/drm/amd/display/dc/hwss/dce110/dce110_hwseq.c
 +++ linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dce110/dce110_hwseq.c
-@@ -3175,6 +3175,19 @@ static void dce110_program_front_end_for
+@@ -3173,6 +3173,19 @@ static void dce110_program_front_end_for
  
  	pipe_ctx->plane_res.scl_data.lb_params.alpha_en = pipe_ctx->bottom_pipe != NULL;
  
@@ -181,7 +181,7 @@ Index: linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dce60/dce60_hwseq.c
 ===================================================================
 --- linux-7.3.orig/drivers/gpu/drm/amd/display/dc/hwss/dce60/dce60_hwseq.c
 +++ linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dce60/dce60_hwseq.c
-@@ -311,6 +311,9 @@ dce60_program_front_end_for_pipe(
+@@ -310,6 +310,9 @@ dce60_program_front_end_for_pipe(
  
  	pipe_ctx->plane_res.scl_data.lb_params.alpha_en = pipe_ctx->bottom_pipe != 0;
  

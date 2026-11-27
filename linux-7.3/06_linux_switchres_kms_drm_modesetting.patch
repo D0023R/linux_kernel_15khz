@@ -10,7 +10,7 @@ Index: linux-7.3/drivers/gpu/drm/drm_connector.c
  	INIT_LIST_HEAD(&connector->modes);
  	mutex_init(&connector->mutex);
  	mutex_init(&connector->cec.mutex);
-@@ -795,6 +796,11 @@ void drm_connector_cleanup(struct drm_co
+@@ -797,6 +798,11 @@ void drm_connector_cleanup(struct drm_co
  	list_for_each_entry_safe(mode, t, &connector->probed_modes, head)
  		drm_mode_remove(connector, mode);
  

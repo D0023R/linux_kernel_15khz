@@ -2,7 +2,7 @@ Index: linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dcn10/dcn10_hwseq.c
 ===================================================================
 --- linux-7.3.orig/drivers/gpu/drm/amd/display/dc/hwss/dcn10/dcn10_hwseq.c
 +++ linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dcn10/dcn10_hwseq.c
-@@ -3028,6 +3028,9 @@ static void update_scaler(struct pipe_ct
+@@ -3027,6 +3027,9 @@ static void update_scaler(struct pipe_ct
  	pipe_ctx->plane_res.scl_data.lb_params.alpha_en = per_pixel_alpha;
  	pipe_ctx->plane_res.scl_data.lb_params.depth = LB_PIXEL_DEPTH_36BPP;
  	/* scaler configuration */
@@ -31,7 +31,7 @@ Index: linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dcn20/dcn20_hwseq.c
 ===================================================================
 --- linux-7.3.orig/drivers/gpu/drm/amd/display/dc/hwss/dcn20/dcn20_hwseq.c
 +++ linux-7.3/drivers/gpu/drm/amd/display/dc/hwss/dcn20/dcn20_hwseq.c
-@@ -1779,6 +1779,9 @@ void dcn20_update_dchubp_dpp(
+@@ -1776,6 +1776,9 @@ void dcn20_update_dchubp_dpp(
  		pipe_ctx->plane_res.scl_data.lb_params.alpha_en = pipe_ctx->plane_state->per_pixel_alpha;
  		ASSERT(pipe_ctx->plane_res.scl_data.lb_params.depth == LB_PIXEL_DEPTH_36BPP);
  		/* scaler configuration */
