@@ -6,7 +6,7 @@ The provided kernel patches enable the 15kHz video output with additional featur
 
 **Current:** 
 
-- *Stable* release: **7.3.6**
+- *Stable* release: **7.3.7**
 - *Longterm* release: **6.18.66**
 - *Longterm* release: **6.12.114**
 - *Longterm* release: **6.6.160**
