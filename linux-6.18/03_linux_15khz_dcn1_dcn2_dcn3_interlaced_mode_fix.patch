@@ -2,7 +2,7 @@ Index: linux-6.18.56/drivers/gpu/drm/amd/display/amdgpu_dm/amdgpu_dm.c
 ===================================================================
 --- linux-6.18.56.orig/drivers/gpu/drm/amd/display/amdgpu_dm/amdgpu_dm.c
 +++ linux-6.18.56/drivers/gpu/drm/amd/display/amdgpu_dm/amdgpu_dm.c
-@@ -6671,6 +6671,8 @@ static void fill_stream_properties_from_
+@@ -6670,6 +6670,8 @@ static void fill_stream_properties_from_
  			timing_out->flags.HSYNC_POSITIVE_POLARITY = 1;
  		if (mode_in->flags & DRM_MODE_FLAG_PVSYNC)
  			timing_out->flags.VSYNC_POSITIVE_POLARITY = 1;
